@@ -1,0 +1,8 @@
+numpy
+matplotlib
+scipy
+seaborn
+requests
+xml-python
+pandas
+streamlit
